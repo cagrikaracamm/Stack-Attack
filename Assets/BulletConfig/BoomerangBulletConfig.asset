@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7837c97ffb977942a0bd8fa3785e3a5, type: 3}
+  m_Name: BoomerangBulletConfig
+  m_EditorClassIdentifier: 
+  bulletName: Boomerang
+  bulletIcon: {fileID: 5718304784226621280, guid: 5e3b83dc6082f27488486bcf31996b23, type: 3}
+  bulletPrefab: {fileID: 2390578525764822386, guid: 26cfb3897592b464f8eadd69ab255d11, type: 3}
+  speed: 5
+  damage: 1
+  lifetime: 3
+  piercingCount: 999
+  spreadAngle: 0
+  bulletCount: 2
+  bulletInterval: 0.3
+  fireRate: 11
+  movementType: 2
+  waveFrequency: 5
+  waveAmplitude: 2
+  speedMultiplier: 1
+  canExplode: 0
+  explosionRadius: 2
+  explosionDamage: 20
+  explosionEffectPrefab: {fileID: 0}
+  size: 1
+  description: 

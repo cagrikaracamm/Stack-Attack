@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7837c97ffb977942a0bd8fa3785e3a5, type: 3}
+  m_Name: UziBulletConfig
+  m_EditorClassIdentifier: 
+  bulletName: Uzi
+  bulletIcon: {fileID: 21300000, guid: f1a36fd059b7cba47a7f7efa19279ac4, type: 3}
+  bulletPrefab: {fileID: 3810436472018808682, guid: a6170870974f2d543905faf144fd9cd0, type: 3}
+  speed: 10
+  damage: 1
+  lifetime: 1
+  piercingCount: 0
+  spreadAngle: 30
+  bulletCount: 12
+  bulletInterval: 0.1
+  fireRate: 10
+  movementType: 0
+  waveFrequency: 5
+  waveAmplitude: 2
+  speedMultiplier: 1
+  canExplode: 0
+  explosionRadius: 2
+  explosionDamage: 5
+  explosionEffectPrefab: {fileID: 0}
+  size: 1
+  description: 

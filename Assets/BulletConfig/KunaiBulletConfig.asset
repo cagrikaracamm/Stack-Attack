@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7837c97ffb977942a0bd8fa3785e3a5, type: 3}
+  m_Name: KunaiBulletConfig
+  m_EditorClassIdentifier: 
+  bulletName: Kunai
+  bulletIcon: {fileID: -2812528802495159281, guid: 75c816638041c9744bb7d4d66067238c, type: 3}
+  bulletPrefab: {fileID: 463333241954458073, guid: 68124ba5b2d2b804284e64af44283cfc, type: 3}
+  speed: 10
+  damage: 1
+  lifetime: 1
+  piercingCount: 1
+  spreadAngle: 15
+  bulletCount: 7
+  bulletInterval: 0.1
+  fireRate: 10
+  movementType: 0
+  waveFrequency: 5
+  waveAmplitude: 2
+  speedMultiplier: 1
+  canExplode: 0
+  explosionRadius: 2
+  explosionDamage: 20
+  explosionEffectPrefab: {fileID: 0}
+  size: 1
+  description: 
